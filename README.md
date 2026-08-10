@@ -1,2 +1,2 @@
-# CyberShield-GenAI
-🛡️ CyberShield AI — an AI-powered Cybersecurity Intelligence Assistant built with Generative AI, Google Gemini, LangChain &amp; Streamlit. Detects Phishing, Scams, Malicious URLs, Screenshot Threats &amp; Password Risks with AI Security Analysis and actionable protection advice.
+# cybershield_Genai
+CyberShield 🛡️ is an AI-powered cybersecurity platform built with GenAI, LangChain &amp; Streamlit. It detects phishing, analyzes scam messages, checks URL safety, analyzes screenshots, evaluates password security, and provides an AI Cybersecurity Chatbot for smart threat detection and security insights.
